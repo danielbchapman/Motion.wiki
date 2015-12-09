@@ -13,9 +13,19 @@ For Windows users you may _**STRONGLY**_ consider using 32-bit as many of the na
 
 _**The project requires Java 1.8**_
 
-###Step 3, Download Toxiclibs and import the Eclipse project
+###Step 3, Download Toxiclibs and other libraries
+
+**Install directly into Eclipse by import**
 
 https://bitbucket.org/postspectacular/
+
+I also incorporate a couple utility libraries, Groups (a Mongo inspired low-impact Java DB, and a Utility project).
+
+**Install via Maven**
+
+https://github.com/danielbchapman/Groups/
+
+https://github.com/danielbchapman/Utilities/
 
 ###Step 4, Attempt a maven install and then install Project Lombok.
 What is project lombok? If you're asking you need to install it now. You'll thank this team for the rest of your enterprise development life: https://projectlombok.org/
