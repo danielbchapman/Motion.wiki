@@ -19,6 +19,12 @@ _**The project requires Java 1.8**_
 
 https://bitbucket.org/postspectacular/
 
+> NOTE: I'm working on integrating toxiclibs via Maven here. You can use this direct fork:
+
+> https://bitbucket.org/danielbchapman/toxiclibs/
+
+> With any luck I'll get this pulled into the main project once I've cleaned it up.
+
 I also incorporate a couple utility libraries, Groups (a Mongo inspired low-impact Java DB, and a Utility project).
 
 **Install via Maven**
