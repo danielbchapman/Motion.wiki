@@ -29,9 +29,11 @@ I also incorporate a couple utility libraries, Groups (a Mongo inspired low-impa
 
 **Install via Maven**
 
-https://github.com/danielbchapman/Groups/
+https://github.com/danielbchapman/Groups/ 1.1.0
 
-https://github.com/danielbchapman/Utilities/
+https://github.com/danielbchapman/Utilities/ 1.0.0
+
+https://github.com/danielbchapman/FxApplication (Development Branch, I may break this dependency later) 0.0.1
 
 ###Step 4, Attempt a maven install and then install Project Lombok.
 What is project lombok? If you're asking you need to install it now. You'll thank this team for the rest of your enterprise development life: https://projectlombok.org/
