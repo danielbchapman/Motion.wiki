@@ -1,9 +1,9 @@
 
-**Motion** is current using JIRA to track issues at the following URL:
+Motion is current using JIRA to track issues at the following URL:
 
 https://motion.atlassian.net/
 
-You can follow motion at:
+You can follow Motion at:
 
 http://cue.lighting
 
