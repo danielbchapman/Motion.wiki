@@ -1,6 +1,5 @@
-# Issue Tracking and Roadmaps
 
-Motion is current using JIRA to track issues at the following URL:
+**Motion** is current using JIRA to track issues at the following URL:
 
 https://motion.atlassian.net/
 
