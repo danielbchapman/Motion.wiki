@@ -27,6 +27,11 @@ https://bitbucket.org/postspectacular/
 
 I also incorporate a couple utility libraries, Groups (a Mongo inspired low-impact Java DB, and a Utility project).
 
+**STEP 3.5--Fix Eclipse Warnings against JavaFX**
+Technically access to JavaFX 2.2 is restricted (for instance if you're on an IBM JVM or the OpenJDK). As the User Interface is running JavaFX 2.2 now (and planned support for Processing 3) you probably need an Oracle JVM. 
+
+After updating your project in Eclipse (Maven -> Update Project) you'll need to locate your JVM in the Libraries tab of Motion Access Rules -> Edit -> Rule(Accessible, javafx/**) This will remove somewhere around 200 warnings. Technically this isn't required, but working with that many JavaFX warnings can quickly become a chore for bug-hunting as the policy is to get warnings down to zero.
+
 **Install via Maven**
 
 https://github.com/danielbchapman/Groups/ 1.1.0
