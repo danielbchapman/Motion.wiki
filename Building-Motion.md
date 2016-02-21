@@ -71,4 +71,6 @@ Run `com.danielbchapman.physics.toxiclibs.Main` and take you should be greeted w
 
 Best of luck! Please contact me with any useful information or updates to this guide. 
 
+Note: this step has been improved in the new Maven build. Please try **maven build:package** (currently Win32) which will provide an executable jar. If you're running outside the IDE this should be the first place to start. A Mac build is on the way as well as Windows 64.
+
 > Written with [StackEdit](https://stackedit.io/).`enter code here
