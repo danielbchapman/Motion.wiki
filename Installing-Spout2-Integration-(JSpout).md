@@ -1,9 +1,7 @@
-# https://github.com/leadedge/Spout2
-
-## STATUS: BROKEN
+### https://github.com/leadedge/Spout2
 ***
-
-
+_NOTE: The integration seems sporadic. If you are not able to connect to Spout consistently please get in touch with me._
+***
 Spout is a common application in the video pipeline similar to Syphon on OSX (But for the Windows operating system). Integrating Spout with Motion requires a bit of configuration to get it working with Motion (though you can reference one of the releases where this work is already done.
 
 First, Spout has two branches and they both share the "JSpout" DLL. Here's the problem:
