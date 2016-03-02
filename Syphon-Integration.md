@@ -2,12 +2,13 @@
 > ###Motion currently uses the last release for Processing 2.0 but this will be reworked to use Processing 3 in the near future. 
 > (https://github.com/Syphon/Processing/releases/tag/latestv2) 
 
-> **NOTE: this link may be broken**
+> **NOTE: This appears to be broken off this project, JSyphon isn't loading properly**
 > You need the following files:
 > * jsyphon.jar
 > * libJSyphon.jnilib
 > * Syphon
 > * Syphon.jar
+
 
 Motion shares frames via Syphon on Apple's OSX Operating System. Much like the JSpout implementation on Windows this frame sharing takes a native frame and shares it if the library is found.
 
