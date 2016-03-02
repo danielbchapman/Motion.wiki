@@ -1,4 +1,4 @@
-# JSypon
+# JSypon (Processing Library)
 > ###Motion currently uses the last release for Processing 2.0 but this will be reworked to use Processing 3 in the near future. 
 > (https://github.com/Syphon/Processing/releases/tag/latestv2) 
 
