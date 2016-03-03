@@ -1,6 +1,11 @@
 # JSypon (Processing Library)
 > ###Motion currently uses the last release for Processing 2.0 but this will be reworked to use Processing 3 in the near future. 
+> ##It looks like there's a bug with the RC3 downloads missing some of the framework, RC1 seems to work fine.
 > (https://github.com/Syphon/Processing/releases/tag/latestv2) 
+
+> (Here's a post with a working download)
+
+>https://socram484.wordpress.com/2013/09/12/using-syphon-with-processing-into-madmapper/
 
 > **NOTE: This appears to be broken off this project, JSyphon isn't loading properly**
 > You need the following files:
@@ -9,9 +14,9 @@
 > * Syphon
 > * Syphon.jar
 
-> These are available as a Zip (tested) here: 
+> These are available as a Zip and I've mirrored that here:
 
-> https://onedrive.live.com/redir?resid=7CD1566E6B004D3B%2152333 
+> https://onedrive.live.com/redir?resid=7CD1566E6B004D3B%2152334
 
 > You can find the required libraries in the "library" folder. This is a build of the RC3 version (latest) with a different native library from JSyphon which appears to fix the issue of frames not sharing.
 
