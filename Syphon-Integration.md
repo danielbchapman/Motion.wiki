@@ -9,6 +9,12 @@
 > * Syphon
 > * Syphon.jar
 
+> These are available as a Zip (tested) here: 
+
+> https://onedrive.live.com/redir?resid=7CD1566E6B004D3B%2152333 
+
+> You can find the required libraries in the "library" folder. This is a build of the RC3 version (latest) with a different native library from JSyphon which appears to fix the issue of frames not sharing.
+
 
 Motion shares frames via Syphon on Apple's OSX Operating System. Much like the JSpout implementation on Windows this frame sharing takes a native frame and shares it if the library is found.
 
