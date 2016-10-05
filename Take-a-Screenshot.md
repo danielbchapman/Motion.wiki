@@ -1,4 +1,4 @@
-#Screenshot Feature
+#Take a Screenshot
 
 Currently Screen Shots are mapped to `F4`
 
